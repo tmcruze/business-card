@@ -1,0 +1,39 @@
+body {
+    margin: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.avatar {
+    width: 150px;
+    border: 2px solid #f72585;
+    border-radius: 10px;
+}
+
+.card {
+    width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    background: #9d4edd;
+    color: #3c096c;
+    border-left: 1px solid #560bad;
+    border-right: 4px solid #560bad;
+    border-bottom: 6px solid #560bad;
+    border-radius: 10px;
+    text-shadow: -1px 0 #f72585, 0 1px #f72585, 1px 0 #f72585, 0 -1px #f72585;
+}
+
+.card-link-wrapper{
+    display: block;
+    width: fit-content;
+    margin: 0 auto;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+.card:hover {
+    box-shadow: 10px 10px #292929;
+    transform: scale(1.05);
+}
